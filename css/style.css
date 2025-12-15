@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #fff7e6;
+}
+
+main {
+    background-color: #fff7e6;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display:grid;
+    gap: 30px;
+    margin: 150px auto 0 auto;
+    justify-content: center;
+    width: 100%;
+    max-width: 1200px;
+    
+}
+
+.fakty, .historia, .film, .mapa, .quiz {
+    margin: 0 auto;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+header {
+    background-color:#d7c49e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    position:fixed;
+    top:0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+    
+.menu ul {
+    display:flex;
+    gap: 20px;
+    list-style: none;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.menu a {
+    font-family: 'Times new roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    animation: menu 2s infinite ease-in-out;
+}
+
+@keyframes menu {
+0% { color:#3e2f1c;}
+50% { color:#5c4521;}
+100% {color:#3e2f1c;}
+}
+
+.logo {
+    font-size: 48px;
+    font-family:'Times New Roman', Times, serif;
+    animation: puls 3s infinite;
+    margin-bottom: 20px;
+    font-weight: bold;
+    border-bottom: 3px solid #5c4521;
+    padding-bottom: 5px;
+}
+
+@keyframes puls {
+    0% { color: #3e2f1c;}
+    50% { color:#5c4521;}
+    100% { color:#3e2f1c;}
+}
+
+
+.historia {
+    max-width: 1000px;
+   padding: 40px;
+   
+   
+    
+}
+
+.historia h2 {
+    
+    font-size:40px;
+    color: #3e2f1c;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.historia ul {
+    margin-bottom: 20px;
+    padding-left: 20px;
+    color:#5c3a21
+}
+
+.historia li {
+    font-size:25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color:#5c3a21
+}
+
+.historia p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color:#5c3a21
+
+}
+
+
+.quiz {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color:#f5f0e1;
+    border: 2px dotted #c29b6c;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.quiz h2 {
+    color: #3e2f1c;
+    margin-bottom: 10px;
+    font-size: 40px;
+    text-align: center;
+}
+
+.quiz p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color:#5c3a21
+}
+
+.quiz input[type="text"], .quiz select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #c29b6c;
+    
+}
+
+.quiz label {
+    font-size: 16px;
+    color:#5c3a21
+}
+
+.quiz input[type="submit"], .quiz input[type="reset"] {
+    width: 120px;
+    padding: 8px 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #5c4521;
+    color: #fff;
+    
+}
+
+.fakty {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.fakty h2 {
+    color: #3e2f1c;
+    margin-bottom: 10px;
+    font-size: 40px;
+    text-align: center;
+    
+}
+
+.fakty table {
+    border-collapse: collapse;
+    width: 100%;}
+
+.fakty td {
+    border: 2px solid #c29b6c;
+    padding: 10px;
+    font-size: 16px;
+    color: #5c3a21;
+}
+
+.fakty tr {
+    background-color: #f5f0e1;
+}
+
+.galeria {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+    
+    
+   
+    
+}
+
+
+.zdjecia {
+    width: 300%;
+    display: flex;
+    animation: slide 9s infinite;
+    
+}
+
+.galeria img {
+    width:33.33%;
+    height: auto;
+    max-height: 500px;
+    
+
+    
+    
+}
+
+@keyframes slide {
+    0% { transform: translateX(0%); }
+    33% { transform: translateX(-33.33%); }
+    66% { transform: translateX(-66.66%); }
+    100% { transform: translateX(0%); }
+}
+
+.film {
+    width: 700px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+
+}
+
+
+
+.mapa iframe {
+    width:100%;
+    height:300px;
+    border:none;
+}
+
+footer {
+    background: #5c4521;
+    color: white;
+    text-align: center;
+    padding:15px;
+}
+
